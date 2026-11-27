@@ -65,4 +65,4 @@ Hyperparameter tuning via `GridSearchCV` (C, gamma for SVM; C, solver for LR) wi
 
 ---
 
-*Benson Moses Palaparthi — [linkedin.com/in/benson-moses-palaparthi](https://www.linkedin.com/in/benson-moses-palaparthi/)*
+*Benson P — [linkedin.com/in/benson-moses](https://www.linkedin.com/in/benson-moses/)*
